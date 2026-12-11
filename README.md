@@ -1,10 +1,10 @@
 <p style="text-align:center;"><img src="./img/fiuba_logo.png" alt="fiuba_logo" width="200"/></p>
 
-# Análisis de Datos
+# Aprendizaje de Máquinas
 
-_29 de septiembre de 2026, Santiago Acevedo, Sofía Picasso, Nicolás Hasbún A._
+_6 de diciembre de 2026, Santiago Acevedo, Sofía Picasso, Nicolás Hasbún A._
 
-Trabajo Final del curso **Análisis de Datos** del Laboratorio de Sistemas Embebidos de la
+Trabajo Final del curso **Aprendizaje de Máquinas** del Laboratorio de Sistemas Embebidos de la
 Universidad de Buenos Aires.
 
 ## Proposal
